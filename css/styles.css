@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    background-color: rgb(227, 190, 58);
+}
+
+h1 {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+    font-size: 90px;
+}
+
+p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navbar navbar-expand-lg bg-body-tertiary {
+    background-color: black;
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(227, 190, 58);
+}
+
+main {
+    min-height: 70vh;
+}
+
+.img-fluid {
+    padding: 0;
+    height: 550px;
+}
+
+.btn-primary {
+    background-color: black;
+    color: white;
+}
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+   
+}
+
+.card-body {
+    background-color: black;
+    color: white;
+}
+
+h3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    color: white;
+}
+
+.list {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-align: center;
+}
+
+.project-btn {
+    background-color: rgb(227, 190, 58);
+    color: black;
+}
+
+.site-footer {
+    padding: 2rem 0;
+    background-color: black;
+    color: white;
+}
